@@ -1,28 +1,25 @@
 🚀 Kwikkit
-
 A premium zero-commission food delivery platform for the Chandigarh Tricity region.
-
 Kwikkit is a modern, high-performance web application designed to redefine food delivery by removing commission barriers for restaurants while delivering a seamless user experience for customers.
-
 Built with a scalable architecture, responsive UI, and production-grade backend APIs, Kwikkit focuses on performance, clarity, and real-world usability.
 
 🌐 Live Demo
-
 👉 https://kwikkit-lyart.vercel.app/
 
 ✨ Key Highlights
-⚡ Zero-Commission Model for restaurant partners
-🎨 Premium UI with glassmorphism & modern design system
-📱 Fully responsive (mobile-first optimized)
-🔐 Secure backend API handling form submissions
-📝 Dynamic blog system with SEO-friendly routing
-📄 Compliance-ready pages (FSSAI & ISO integration)
-🚀 Production deployment via Vercel
+ ⚡ Zero-Commission Model for restaurant partners
+ 🎨 Premium UI with glassmorphism & modern design system
+ 📱 Fully responsive (mobile-first optimized)
+ 🔐 Secure backend API handling form submissions
+ 📝 Dynamic blog system with SEO-friendly routing
+ 📄 Compliance-ready pages (FSSAI & ISO integration)
+ 🚀 Production deployment via Vercel
+
 🧠 Core Features
-🎨 Modern UI/UX
-Dark-green & cream premium theme
-Smooth animations & fluid transitions
-Touch-optimized mobile interactions
+ 🎨 Modern UI/UX
+     Dark-green & cream premium theme
+     Smooth animations & fluid transitions
+      Touch-optimized mobile interactions
 Consistent design system across all pages
 📜 Legal & Compliance System
 Sticky sidebar navigation (desktop)
